@@ -10,7 +10,7 @@ jobs:
        contents: read
       
      steps:
-     - uses: actions/github-script@0.8.0
+     - uses: actions/github-script@v9.0.0
        with:
         github-token: ${{ secrets.GITHUB_TOKEN }} 
         script: |
