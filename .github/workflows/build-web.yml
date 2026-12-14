@@ -1,0 +1,11 @@
+name: build-web
+
+on:
+  workflow_call:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: dotnet restore
+      - run: dotnet build
