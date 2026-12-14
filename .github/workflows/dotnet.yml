@@ -11,5 +11,5 @@ on:
 
 jobs:
   call-workflow:
-    uses: ./.github/workflows/build-web.yml
+    uses: mahendra-shinde/sample-asp/.github/workflows/build-web.yml@main
     
